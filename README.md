@@ -1,6 +1,6 @@
 <div align="center">
 
-# GUST, by [Nautilus Labs](https://github.com/nautilus-os)
+# GUST, by [PO Labs](https://github.com/nautilus-os)
 
 ![version](https://img.shields.io/badge/version-1.0-blue?style=flat-square)
 ![license](https://img.shields.io/badge/license-MIT-green?style=flat-square)
@@ -12,7 +12,7 @@
 
 ## What is this?
 
-GUST is a full-featured web proxy that lives entirely inside a single HTML file, allowing you to use it without any setup, hosting, or terminal access. It was built by the Nautilus Labs team to be a replacement for every single other proxy out there, and to put an end to school blocked proxies once and for all. 
+GUST is a full-featured web proxy that lives entirely inside a single HTML file, allowing you to use it without any setup, hosting, or terminal access. It was built by the PO Labs team to be a replacement for every single other proxy out there, and to put an end to school blocked proxies once and for all. 
 
 ---
 
